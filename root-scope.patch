@@ -1,0 +1,12 @@
+--- a/token_meter/cli.py
++++ b/token_meter/cli.py
+@@ -39,7 +39,8 @@
+         chunks: list[str] = []
+         file_count = 0
+         for path in target.rglob("*"):
+-            if any(part in IGNORED_DIRS for part in path.parts):
++            directory_parts = path.relative_to(target).parts[:-1]
++            if any(part in IGNORED_DIRS for part in directory_parts):
+                 continue
+             if path.is_file():
+                 try:

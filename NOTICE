@@ -1,0 +1,12 @@
+Prompt Census
+Copyright (c) 2027 Prompt Census contributors
+
+The optional root-scope.patch modifies the selection filter of Token Meter.
+Copyright (c) 2027 RodolfoNavarro4251
+MIT License, included in LICENSE
+Source: https://github.com/RodolfoNavarro4251/token-meter/blob/d55139cecfa82d2c9f217255fb368527e9344b79/token_meter/cli.py
+License: https://github.com/RodolfoNavarro4251/token-meter/blob/d55139cecfa82d2c9f217255fb368527e9344b79/LICENSE
+
+The comparison harness selects only the directory walk and estimator from a
+separately supplied copy. The standalone inventory is an independent implementation.
+No endorsement or affiliation is implied.
